@@ -1,0 +1,48 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>С 8 Марта, любимая Мама!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>💐 С 8 Марта, Мама! 💐</h1>
+            <p class="subtitle">Поздравление от Златы</p>
+        </header>
+
+        <main>
+            <div class="card">
+                <div class="gif-container">
+                    <!-- Убедитесь, что файл 2.gif лежит в той же папке -->
+                    <img src="2.gif" alt="Праздничная анимация" class="main-gif">
+                </div>
+                
+                <div class="message">
+                    <p>Мамочка, ты самая лучшая!</p>
+                    <p>Желаю тебе весеннего настроения, улыбок и счастья!</p>
+                </div>
+            </div>
+
+            <div class="game-section">
+                <h2>🌸 Собери букет для мамы 🌸</h2>
+                <p>Кликай по цветам, чтобы собрать их в вазу!</p>
+                <div class="game-area" id="gameArea">
+                    <div class="vase" id="vase">🏺</div>
+                    <div class="flowers-container" id="flowersContainer"></div>
+                </div>
+                <p>Собрано цветов: <span id="score">0</span>/10</p>
+                <button id="restartBtn" class="hidden">Сыграть ещё раз</button>
+            </div>
+        </main>
+
+        <footer>
+            <p>С любовью, Злата ❤️</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
